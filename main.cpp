@@ -1,3 +1,7 @@
+// Jonathan Contreras-Jimenez
+// 11/30/2026
+// Quick Sorting Algorithm
+
 #include <iostream>
 #include <vector>
 #include <algorithm> // For std::swap
